@@ -1,0 +1,34 @@
+{
+  "name": "@ktmcp-cli/appveyor",
+  "version": "1.0.0",
+  "description": "CLI for AppVeyor CI/CD platform",
+  "main": "bin/appveyor.js",
+  "bin": {
+    "appveyor": "./bin/appveyor.js"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node bin/appveyor.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "appveyor",
+    "ci",
+    "cd",
+    "continuous-integration",
+    "continuous-deployment",
+    "build",
+    "deploy",
+    "cli"
+  ],
+  "author": "KTMCP",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.0.0",
+    "axios": "^1.6.0",
+    "chalk": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
